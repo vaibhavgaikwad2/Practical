@@ -1,0 +1,4 @@
+Install: python -m pip install notebook
+Launch:  python -m notebook
+Alternative: https://colab.research.google.com/
+Open a .ipynb and choose Kernel -> Restart & Run All.

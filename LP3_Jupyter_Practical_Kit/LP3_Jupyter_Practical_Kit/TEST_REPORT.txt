@@ -1,0 +1,6 @@
+Notebook smoke-test report
+==========================
+Passed execution smoke tests: 9 notebooks (all Group A and Group B except ANN runtime).
+Bank Customer Churn ANN notebook: Python cells syntax-checked; TensorFlow model training not run in this build environment.
+Reason: TensorFlow is a platform/Python-version-sensitive dependency and is listed with its install command in Setup/ML_INSTALL_COMMANDS.md.
+Solidity contracts are supplied for compilation/deployment in Remix IDE; they are not Python-executable notebooks.
